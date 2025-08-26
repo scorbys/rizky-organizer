@@ -116,7 +116,7 @@ const CustomerTable = () => {
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div className="space-y-1">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center">
+                <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center">
                   <Users className="w-5 h-5 text-white" />
                 </div>
                 <div>
@@ -129,7 +129,7 @@ const CustomerTable = () => {
             </div>
             <button 
               onClick={() => setShowAddModal(true)}
-              className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-6 py-3 rounded-2xl font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25"
+              className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-6 py-3 rounded-2xl font-semibold transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25"
             >
               <div className="absolute inset-0 bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
               <div className="relative flex items-center gap-2">
@@ -252,7 +252,7 @@ const CustomerTable = () => {
                         className="group hover:bg-slate-50/50 transition-all duration-200 hover:shadow-sm"
                       >
                         <td className="py-6 px-8">
-                          <div className="w-8 h-8 bg-sky-400 rounded-xl flex items-center justify-center text-white font-bold text-sm">
+                          <div className="w-8 h-8 text-slate-600 bg-white border border-slate-300 rounded-xl flex items-center justify-center font-bold text-sm">
                             {index + 1}
                           </div>
                         </td>
@@ -328,7 +328,7 @@ const CustomerTable = () => {
                   <button className="px-4 py-2 text-sm font-medium text-slate-600 bg-white border border-slate-300 rounded-xl hover:bg-slate-50 hover:shadow-md transition-all duration-200">
                     Previous
                   </button>
-                  <div className="px-4 py-2 text-sm font-bold text-white bg-gradient-to-r from-blue-500 to-purple-500 rounded-xl shadow-md">
+                  <div className="px-4 py-2 text-sm font-bold text-slate-600 bg-white border border-slate-300 rounded-xl hover:bg-slate-50 hover:shadow-md transition-all duration-200">
                     1
                   </div>
                   <button className="px-4 py-2 text-sm font-medium text-slate-600 bg-white border border-slate-300 rounded-xl hover:bg-slate-50 hover:shadow-md transition-all duration-200">
@@ -358,7 +358,7 @@ const CustomerTable = () => {
                 <div className="p-8">
                   <div className="flex items-center justify-between mb-8">
                     <div className="flex items-center space-x-3">
-                      <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center">
+                      <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center">
                         <Plus className="w-5 h-5 text-white" />
                       </div>
                       <div>
