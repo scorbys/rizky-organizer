@@ -11,7 +11,6 @@ import {
   HorizontaLDots,
   ListIcon,
   PageIcon,
-  TableIcon,
   UserCircleIcon,
 } from "../icons/index";
 
@@ -26,7 +25,7 @@ const navItems: NavItem[] = [
   {
     icon: <GridIcon />,
     name: "Dashboard",
-    subItems: [{ name: "Ecommerce", path: "/", pro: false }],
+    path: "/",
   },
   {
     icon: <CalenderIcon />,
@@ -34,28 +33,26 @@ const navItems: NavItem[] = [
     path: "/calendar",
   },
   {
+    name: "Pemesanan",
+    icon: <ListIcon />,
+    subItems: [
+      { name: "Inventory", path: "/inventory", pro: false },
+      { name: "Order", path: "/order", pro: false },
+      { name: "Customer", path: "/customer", pro: false },
+    ],
+  },
+  {
+    name: "Transaksi",
+    icon: <PageIcon />,
+    subItems: [
+      { name: "Penjualan", path: "/penjualan", pro: false },
+      { name: "Demographic", path: "/demographic", pro: false },
+    ],
+  },
+  {
     icon: <UserCircleIcon />,
     name: "User Profile",
     path: "/profile",
-  },
-
-  {
-    name: "Forms",
-    icon: <ListIcon />,
-    subItems: [{ name: "Form Elements", path: "/form-elements", pro: false }],
-  },
-  {
-    name: "Tables",
-    icon: <TableIcon />,
-    subItems: [{ name: "Basic Tables", path: "/basic-tables", pro: false }],
-  },
-  {
-    name: "Pages",
-    icon: <PageIcon />,
-    subItems: [
-      { name: "Blank Page", path: "/blank", pro: false },
-      { name: "404 Error", path: "/error-404", pro: false },
-    ],
   },
 ];
 
